@@ -10,6 +10,12 @@ Systems engineer building in public, one project at a time. I build with AI assi
 
 *The name: "migo" (from Miguel, sounds like "amigo", friend) + "pin" (a connection point, and a pinned point).*
 
+**Support (optional):**
+
+- [GitHub Sponsors](https://github.com/sponsors/migopin)
+- [Ko-fi](https://ko-fi.com/migopin): card or PayPal
+- Bre-B (Colombia only, COP): key `@MGV297`
+
 🌐 [migopin.com](https://migopin.com)
 
 ---
@@ -23,3 +29,9 @@ Ingeniero de sistemas construyendo en público, un proyecto a la vez. Construyo 
 **Lección aprendida a las malas:** primero un *spike*, una prueba barata y desechable que dice si una idea funciona antes de que pueda dañar el proyecto.
 
 *El nombre: "migo" (de Miguel, suena a "amigo") + "pin" (un punto de conexión y un punto fijado).*
+
+**Apoyo (opcional):**
+
+- [GitHub Sponsors](https://github.com/sponsors/migopin)
+- [Ko-fi](https://ko-fi.com/migopin): tarjeta o PayPal
+- Bre-B (solo Colombia, en pesos): Llave `@MGV297`
